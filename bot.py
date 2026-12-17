@@ -181,7 +181,8 @@ def main():
 
 if __name__ == '__main__':
     logging.info("বট চালু হচ্ছে...")
-    main()import logging
+    main()
+    import logging
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup
 from telegram.ext import (
     ApplicationBuilder, ContextTypes, CommandHandler, MessageHandler, filters, CallbackQueryHandler
@@ -363,5 +364,5 @@ def main():
     application.run_polling()
 
 if __name__ == '__main__':
-    logging.info("বট চালু হচ্ছে...")
+    logging.info("বট চালু হচ্ছে...") 
     main()
